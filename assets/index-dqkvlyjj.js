@@ -1,0 +1,1 @@
+{"id":"/assets/index-dqkvlyjj.js","path":"/assets/index-dqkvlyjj.js","sha":"2c04733dcd2afee92aa65858696d1826c42e0a5f","mime_type":"application/javascript","size":180481,"site_id":"d076a9a6-7724-495f-9340-2503af91fecf","deploy_id":"685d23ba67e23831b8b34cbc"}
